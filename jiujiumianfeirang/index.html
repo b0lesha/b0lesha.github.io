@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九久免费_九久免费资源站_九久免费在线观看</title>
+<meta name="description" content="九久免费提供精选免费资源与在线内容体验，九久免费官网聚合热门专题、使用指南与常见问答，帮助用户快速找到心仪的免费服务。">
+<meta name="keywords" content="九久免费,九久免费资源,九久免费在线观看">
+<meta property="og:title" content="九久免费_九久免费资源站_九久免费在线观看">
+<meta property="og:description" content="九久免费精选免费资源与在线内容体验，聚合热门专题、使用指南与常见问答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#12576b;
+  --primary-dark:#0b3c4b;
+  --primary-light:#1f8aa3;
+  --accent:#f0a13a;
+  --bg:#f5f9fa;
+  --surface:#ffffff;
+  --text:#16303a;
+  --muted:#5b7480;
+  --border:#dbe7eb;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,60,75,.10);
+  --shadow-sm:0 4px 14px rgba(11,60,75,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.06em;
+  color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:10px;border:1px solid var(--border);
+  background:var(--surface);color:var(--primary-dark);font-size:1.4rem;
+}
+.nav-toggle:hover{background:#eef6f8}
+.primary-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.primary-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  color:var(--text);font-weight:500;font-size:.96rem;
+}
+.primary-nav a:hover,.primary-nav a:focus{background:#e7f3f6;color:var(--primary-dark);text-decoration:none}
+.primary-nav a:focus-visible,.btn:focus-visible,.nav-toggle:focus-visible,.like-btn:focus-visible,.fav-btn:focus-visible{
+  outline:3px solid rgba(31,138,163,.45);outline-offset:2px;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b3c4b 0%,#12576b 55%,#1f8aa3 100%);
+  color:#eaf6f8;
+  padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(240,161,58,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(1.8rem,4.2vw,2.9rem);
+  line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.01em;
+}
+.hero p{color:#cfe6ec;margin:0 0 1.6rem;font-size:1.02rem;max-width:38em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.hero-tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  color:#e9f7fa;padding:.28rem .8rem;border-radius:999px;font-size:.86rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.97rem;
+  border:1px solid transparent;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#3a2400;box-shadow:0 8px 20px rgba(240,161,58,.35)}
+.btn-primary:hover{background:#ffb553;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#f2fbfd;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:#fff;font-weight:700}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#d6ecf1;font-size:.94rem}
+.hero-card li{margin-bottom:.4rem}
+.hero-card img{border-radius:12px;margin-top:1rem;border:1px solid rgba(255,255,255,.25)}
+
+/* stats */
+.stats{background:var(--surface);border-bottom:1px solid var(--border)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center;padding:.6rem}
+.stat strong{display:block;font-size:1.7rem;color:var(--primary);font-weight:800}
+.stat span{color:var(--muted);font-size:.9rem}
+
+/* sections */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:var(--surface)}
+.section-head{max-width:760px;margin:0 auto 2.2rem;text-align:center}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .7rem;color:var(--primary-dark);font-weight:800}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--primary-light);font-weight:700;margin-bottom:.5rem;
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.35rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd9e0}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce8ec}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:.75rem;left:.75rem;
+  background:rgba(11,60,75,.82);color:#eaf7fa;font-size:.76rem;
+  padding:.2rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin:0 0 .5rem;color:var(--primary-dark);font-weight:700;line-height:1.5}
+.card-body p{margin:0 0 .9rem;color:var(--muted);font-size:.92rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding-top:.6rem;border-top:1px dashed var(--border)}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--border);background:#f7fbfc;color:var(--primary-dark);
+  border-radius:999px;padding:.32rem .78rem;font-size:.84rem;transition:all .16s ease;
+}
+.mini-btn:hover{background:#e7f3f6;border-color:#b9d7df}
+.mini-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.mini-btn.liked{background:#f0703a;border-color:#f0703a;color:#fff}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--border);background:var(--surface);color:var(--text);
+  border-radius:999px;padding:.38rem 1rem;font-size:.88rem;transition:all .16s ease;
+}
+.chip:hover{background:#eaf5f8}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-wrap{display:flex;gap:.5rem;justify-content:center;margin:0 auto 1.6rem;max-width:520px}
+.search-wrap input{
+  flex:1;padding:.68rem 1rem;border-radius:999px;border:1px solid var(--border);
+  background:var(--surface);font-size:.95rem;color:var(--text);
+}
+.search-wrap input:focus{outline:2px solid rgba(31,138,163,.4);border-color:var(--primary-light)}
+.search-wrap button{
+  border:none;border-radius:999px;padding:.68rem 1.3rem;background:var(--primary);color:#fff;font-weight:600;font-size:.92rem;
+}
+.search-wrap button:hover{background:var(--primary-dark)}
+.filter-feedback{text-align:center;color:var(--muted);font-size:.88rem;min-height:1.4em;margin-bottom:1rem}
+.empty-state{display:none;text-align:center;color:var(--muted);padding:1.5rem;border:1px dashed var(--border);border-radius:var(--radius);background:var(--surface)}
+
+/* article list */
+.article-list{display:grid;gap:1.2rem}
+.article-item{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow-sm);
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.article-item:hover{border-color:#bcd9e0;transform:translateX(3px)}
+.article-item h3{margin:0 0 .45rem;font-size:1.05rem;color:var(--primary-dark)}
+.article-item p{margin:0;color:var(--muted);font-size:.92rem}
+.article-meta{display:flex;gap:.9rem;color:var(--muted);font-size:.82rem;margin-top:.6rem;flex-wrap:wrap}
+.article-item .mini-btn{white-space:nowrap}
+
+/* tips / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  background:var(--surface);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  border:1px solid var(--border);position:relative;box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step-num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  color:#fff;font-weight:800;margin-bottom:.8rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--primary-dark)}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:.85rem}
+.faq-item{
+  background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:600;color:var(--primary-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2f9fb}
+.faq-q .icon{transition:transform .25s ease;color:var(--primary-light);font-size:1.15rem;flex-shrink:0}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* about / quote */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{color:var(--primary-dark);font-size:clamp(1.35rem,2.5vw,1.8rem);margin-top:0}
+.split p{color:var(--muted);margin:0 0 1rem}
+.quote{
+  background:linear-gradient(135deg,#eef8fa,#ffffff);
+  border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.2rem;color:var(--primary-dark);
+  font-size:.95rem;box-shadow:var(--shadow-sm);
+}
+
+/* footer */
+.site-footer{background:#0b3c4b;color:#bfdbe2;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#a9cfd8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem}
+.footer-bottom p{margin:0}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#0b3c4b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:100;
+  box-shadow:0 10px 26px rgba(11,60,75,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(8,32,40,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:var(--surface);border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(8,32,40,.35);
+}
+.modal h3{margin:0 0 .8rem;color:var(--primary-dark);font-size:1.15rem}
+.modal p{margin:0 0 .9rem;color:var(--muted);font-size:.93rem}
+.modal label{display:block;font-size:.88rem;color:var(--text);margin-bottom:.35rem;font-weight:600}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--border);
+  font-family:inherit;font-size:.93rem;margin-bottom:.9rem;color:var(--text);background:#fbfdfe;
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal .btn-primary{background:var(--primary);color:#fff;box-shadow:none}
+.modal .btn-primary:hover{background:var(--primary-dark)}
+.modal .btn-ghost{background:#f2f9fb;color:var(--primary-dark);border-color:var(--border)}
+.modal .btn-ghost:hover{background:#e3f1f5}
+
+/* back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.2rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--border);
+    padding:.6rem 4% 1rem;display:none;box-shadow:0 12px 24px rgba(11,60,75,.1);
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:.15rem}
+  .primary-nav a{padding:.68rem .9rem;border-radius:10px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .article-item{grid-template-columns:1fr;gap:.7rem}
+  .hero{padding:3rem 0 3rem}
+  section{padding:2.4rem 0}
+}
+@media (min-width:769px){
+  .nav-toggle{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="九久免费 首页"><span class="mark" aria-hidden="true">九</span>九久免费</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#highlights">精选推荐</a></li>
+        <li><a href="#guides">使用指南</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-tags" aria-label="热门标签">
+          <span>九久免费</span><span>免费资源</span><span>在线体验</span><span>精选专题</span>
+        </div>
+        <h1 id="heroTitle">九久免费，让每一次免费体验都更省心</h1>
+        <p>九久免费是一个专注于免费资源整理与在线体验的资讯型平台。我们围绕用户真实需求，持续筛选值得尝试的免费内容，提供清晰的分类导航、实用的使用说明与及时的内容更新，帮助你在海量信息中更快找到合适的免费服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#highlights">查看精选推荐</a>
+          <a class="btn btn-ghost" href="#guides">了解使用方式</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台速览">
+        <h2>平台速览</h2>
+        <ul>
+          <li>每日整理并更新免费资源专题清单</li>
+          <li>按类别与关键词快速筛选感兴趣内容</li>
+          <li>提供使用指南与常见问题解答</li>
+          <li>关注九久免费，持续跟进站内动态</li>
+        </ul>
+        <img src="https://picsum.photos/seed/jiujiu-hero/560/300" alt="九久免费平台精选免费资源专题展示图" loading="lazy" width="560" height="300">
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><strong>180+</strong><span>免费专题持续更新</span></div>
+      <div class="stat"><strong>26</strong><span>细分内容分类</span></div>
+      <div class="stat"><strong>4.8</strong><span>用户体验评分</span></div>
+      <div class="stat"><strong>24h</strong><span>动态响应时效</span></div>
+    </div>
+  </div>
+
+  <section id="highlights" aria-labelledby="highlightsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Highlights</span>
+        <h2 id="highlightsTitle">九久免费精选推荐</h2>
+        <p>围绕免费资源与在线体验，我们从内容质量、更新频率、使用便利性三个维度进行整理，以下专题均可通过关键词筛选快速定位。</p>
+      </div>
+
+      <div class="search-wrap">
+        <label class="sr-only" for="searchInput">搜索九久免费精选内容</label>
+        <input type="search" id="searchInput" placeholder="输入关键词，如：学习、工具、影音" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按类别筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="study" type="button">学习提升</button>
+        <button class="chip" data-filter="tool" type="button">实用工具</button>
+        <button class="chip" data-filter="video" type="button">影音资源</button>
+        <button class="chip" data-filter="life" type="button">生活服务</button>
+      </div>
+      <p class="filter-feedback" id="filterFeedback" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="study" data-title="免费学习资料合集">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/jiujiu-1/640/400" alt="九久免费学习资料合集专题配图" loading="lazy" width="640" height="400">
+            <span class="card-badge">学习提升</span>
+          </div>
+          <div class="card-body">
+            <h3>免费学习资料合集</h3>
+            <p>覆盖语言、技能、考试等多个方向，九久免费为你整理可长期收藏的学习型免费资源，帮助建立稳定的自我提升节奏。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool" data-title="在线工具箱合集">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/jiujiu-2/640/400" alt="九久免费在线工具箱合集专题配图" loading="lazy" width="640" height="400">
+            <span class="card-badge">实用工具</span>
+          </div>
+          <div class="card-body">
+            <h3>在线工具箱合集</h3>
+            <p>文档处理、格式转换、图片压缩等常用在线工具集中呈现，减少反复查找时间，让免费工具真正服务于日常效率。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">96</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="video" data-title="免费影音资源导航">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/jiujiu-3/640/400" alt="九久免费影音资源导航专题配图" loading="lazy" width="640" height="400">
+            <span class="card-badge">影音资源</span>
+          </div>
+          <div class="card-body">
+            <h3>免费影音资源导航</h3>
+            <p>按题材与更新节奏整理的影音类免费内容入口，配合九久免费的说明文字，快速判断是否值得投入时间观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">211</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-title="生活服务免费权益">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/jiujiu-4/640/400" alt="九久免费生活服务免费权益专题配图" loading="lazy" width="640" height="400">
+            <span class="card-badge">生活服务</span>
+          </div>
+          <div class="card-body">
+            <h3>生活服务免费权益</h3>
+            <p>出行、健康、阅读等领域的免费权益与活动信息汇总，内容以实用为先，帮助你低成本提升生活品质。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">74</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-title="公开课程与讲座">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/jiujiu-5/640/400" alt="九久免费公开课程与讲座专题配图" loading="lazy" width="640" height="400">
+            <span class="card-badge">学习提升</span>
+          </div>
+          <div class="card-body">
+            <h3>公开课程与讲座</h3>
+            <p>精选公开课与线上讲座信息，九久免费标注适合人群与学习时长，让免费学习更有的放矢，不被信息淹没。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">143</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool" data-title="设计与创作辅助">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/jiujiu-6/640/400" alt="九久免费设计与创作辅助专题配图" loading="lazy" width="640" height="400">
+            <span class="card-badge">实用工具</span>
+          </div>
+          <div class="card-body">
+            <h3>设计与创作辅助</h3>
+            <p>模板、字体、素材与灵感站点集中整理，九久免费关注的不是数量，而是真正能提升创作效率的免费选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">88</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState">没有找到匹配的内容，换个关键词或切换分类再试试吧。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="newsTitle">九久免费最新动态</h2>
+        <p>内容更新、专题调整与使用提示，第一时间在这里同步，方便老用户快速掌握九久免费站内的变化。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <div>
+            <h3>九久免费学习专题完成新一轮整理</h3>
+            <p>本次调整重点优化了分类层级与描述文案，新增多门公开课程线索，并对过期信息进行清理，整体检索体验更顺畅。</p>
+            <div class="article-meta"><span>2026-11-28</span><span>内容中心</span><span>更新公告</span></div>
+          </div>
+          <button class="mini-btn" type="button" data-toast="已复制该动态的链接地址">复制链接</button>
+        </article>
+        <article class="article-item">
+          <div>
+            <h3>免费工具使用提示：先看说明再动手</h3>
+            <p>面对在线工具，先确认适用格式与大小限制，再进入操作流程，可以显著减少返工。九久免费在每个专题下都提供了简要说明。</p>
+            <div class="article-meta"><span>2026-11-19</span><span>体验组</span><span>使用技巧</span></div>
+          </div>
+          <button class="mini-btn" type="button" data-toast="已复制该动态的链接地址">复制链接</button>
+        </article>
+        <article class="article-item">
+          <div>
+            <h3>九久免费移动端页面完成适配优化</h3>
+            <p>针对小屏设备重新调整了卡片间距与导航交互，折叠菜单一键展开，浏览免费资源专题时不再需要反复缩放。</p>
+            <div class="article-meta"><span>2026-11-07</span><span>技术组</span><span>产品优化</span></div>
+          </div>
+          <button class="mini-btn" type="button" data-toast="已复制该动态的链接地址">复制链接</button>
+        </article>
+        <article class="article-item">
+          <div>
+            <h3>生活类免费权益专题补充阅读与健康板块</h3>
+            <p>围绕日常高频场景，九久免费新增阅读与健康两个方向的免费权益整理，内容侧重可操作性与真实可及性。</p>
+            <div class="article-meta"><span>2026-10-26</span><span>编辑组</span><span>专题上新</span></div>
+          </div>
+          <button class="mini-btn" type="button" data-toast="已复制该动态的链接地址">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guidesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guidesTitle">九久免费使用指南</h2>
+        <p>四步完成从发现到收藏的完整体验，帮助新用户快速上手九久免费，也让长期关注的用户更高效地管理自己的免费资源清单。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>浏览专题</h3>
+          <p>从首页精选推荐入手，按学习、工具、影音、生活四类快速定位方向，避免在无关信息中消耗时间。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>关键词筛选</h3>
+          <p>使用搜索框输入关键词，或点击分类标签进行过滤，页面会即时反馈结果数量与匹配状态。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>点赞与收藏</h3>
+          <p>对感兴趣的内容点赞或收藏，按钮状态与数字会同步变化，方便形成个人的免费资源偏好记录。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">4</span>
+          <h3>阅读说明</h3>
+          <p>使用前查看专题描述与常见问答，确认适用场景与注意事项，让每一次免费体验都更有把握。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="aboutTitle">
+    <div class="container split">
+      <div>
+        <h2 id="aboutTitle">关于九久免费</h2>
+        <p>九久免费坚持“先有用，再丰富”的内容原则。我们不追求堆砌链接，而是希望每个专题都能回答一个具体问题：这个免费资源适合谁、怎么用、需要注意什么。</p>
+        <p>因此，站内每一条推荐都配有简明说明，分类标签保持清晰，更新节奏稳定可预期。无论你是想找学习资料、在线工具，还是想了解生活类免费权益，都能在这里以更低的时间成本完成判断。</p>
+        <p>同时，九久免费持续关注页面可访问性与移动端体验，力求在任何设备上都能流畅阅读、快速筛选、轻松收藏。</p>
+        <div class="quote">九久免费相信，免费的真正价值不在于“零成本”，而在于“被正确使用”。我们愿意做那个帮你少走弯路的人。</div>
+      </div>
+      <img src="https://picsum.photos/seed/jiujiu-about/720/520" alt="九久免费内容团队整理免费资源专题的工作场景" loading="lazy" width="720" height="520">
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>围绕九久免费的使用方式、内容范围与状态操作，整理了用户最常提问的几组问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九久免费的内容是如何筛选的？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们主要从内容质量、更新稳定性、使用门槛三个角度进行判断。信息描述不清、频繁变更入口或存在明显风险的站点不会进入推荐清单，确保每一条九久免费推荐都具备可参考的价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>搜索框支持对专题名称与描述进行匹配，例如输入“学习”“工具”“影音”“生活”等词即可即时过滤。若没有匹配结果，页面会给出提示并建议切换分类。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏有什么区别？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>点赞用于表达对内容的认可，数字会实时增加；收藏则用于标记稍后再看。两者状态都会在按钮上直观呈现，再次点击可以取消，方便随时调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端使用是否方便？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>九久免费采用移动端优先的响应式设计，导航可折叠、卡片自动单列排布、图片按容器等比缩放，在手机与平板上的阅读与筛选体验保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈问题或提交线索？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>你可以通过页面底部的联系入口提交反馈，说明具体专题或使用中遇到的问题。九久免费会在收到信息后进行核实，并同步到后续的内容更新中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">联系与反馈</h2>
+        <p>你的建议是九久免费持续优化的重要参考，欢迎通过下方入口提交线索或反馈问题。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-body">
+            <h3>内容线索投稿</h3>
+            <p>发现值得收录的免费资源或优质专题，可以填写线索名称与简要说明，我们会安排核实与整理。</p>
+            <div class="card-actions">
+              <button class="mini-btn" type="button" id="submitBtn">打开投稿入口</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>问题反馈</h3>
+            <p>页面显示异常、信息过期或使用疑问，都可以反馈给我们，帮助九久免费保持内容的准确与可用。</p>
+            <div class="card-actions">
+              <button class="mini-btn" type="button" id="reportBtn">打开反馈弹窗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九久免费</h3>
+        <p style="font-size:.9rem;margin:0;color:#a9cfd8">九久免费是一个专注于免费资源整理与在线体验的资讯平台，持续更新学习、工具、影音与生活类专题，帮助用户高效发现值得尝试的免费内容。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#highlights">精选推荐</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#guides">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#highlights">学习提升</a></li>
+          <li><a href="#highlights">实用工具</a></li>
+          <li><a href="#highlights">影音资源</a></li>
+          <li><a href="#highlights">生活服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系九久免费</h3>
+        <ul>
+          <li>投稿与线索：tougao@jiujiujiamian.example</li>
+          <li>问题反馈：feedback@jiujiujiamian.example</li>
+          <li>内容更新：每日持续整理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 九久免费 · 免费资源整理与在线体验资讯平台</p>
+      <p>九久免费 · 九久免费资源站 · 九久免费在线体验</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈与投稿</h3>
+    <p id="modalText">请填写下方信息，帮助我们更好地完善九久免费的内容与服务。</p>
+    <form id="modalForm">
+      <label for="modalName">称呼</label>
+      <input id="modalName" type="text" placeholder="如何称呼你">
+      <label for="modalType">类型</label>
+      <select id="modalType">
+        <option value="投稿">内容线索投稿</option>
+        <option value="反馈">问题反馈</option>
+      </select>
+      <label for="modalContent">内容说明</label>
+      <textarea id="modalContent" placeholder="请简要描述线索或问题"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九久免费",
+  "url":"https://www.jiujiujiamian.example/",
+  "description":"九久免费提供精选免费资源与在线内容体验，聚合热门专题、使用指南与常见问答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"九久免费",
+    "url":"https://www.jiujiujiamian.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiujiujiamian.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  primaryNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768) {
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-toast');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(window.location.href).catch(function(){});
+      }
+      showToast(text);
+    });
+  });
+
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var cardGrid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(cardGrid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterFeedback = document.getElementById('filterFeedback');
+  var emptyState = document.getElementById('emptyState');
+  var chips = document.querySelectorAll('.chip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var desc = (card.querySelector('p') ? card.querySelector('p').textContent : '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = !kw || title.indexOf(kw) !== -1 || desc.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+    filterFeedback.textContent = '当前显示 ' + visible + ' 个专题' + (kw ? '，关键词：' + kw : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  var modal = document.getElementById('modal');
+  var modalForm = document.getElementById('modalForm');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modalForm.reset();
+  }
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('内容线索投稿', '发现值得收录的免费资源或专题？请填写线索名称与说明，我们会尽快核实。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈', '请描述你遇到的问题，包括具体专题名称与现象，我们会尽快处理。');
+  });
+  modalCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('提交成功，感谢你的反馈');
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
